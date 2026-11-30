@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+simulation/results_rerun/
+agent_based/*_V3/
+agent_based/*_V4/
+.data/
+result_*.npz
+result_*.json
+
+# Data from the paper runs, kept locally and shared on request
+simulation/results/
+hardware/logs/

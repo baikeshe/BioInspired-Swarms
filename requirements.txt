@@ -1,0 +1,5 @@
+numpy==2.2.6
+pandas==2.3.3
+matplotlib==3.10.9
+cvxopt==1.3.3
+robotarium_python_simulator @ git+https://github.com/robotarium/robotarium_python_simulator.git@307269846b2761528586e9c3f47d0a8bec21692f
