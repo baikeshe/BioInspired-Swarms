@@ -28,7 +28,7 @@ Arrays with one row per time step (2500 steps of 0.165 s)
   sir                 numbers of susceptible, infected and recovered robots
   infected            number of infected robots
   commit              site of each robot in the same order as counts (0 to 3), or -1 when uncommitted
-  state               per robot the values y (committed), k (site), s (advocated site), I (infected) and R (recovered)
+  state               per robot the values y (committed), k (site), s (advocated site, 1 to 4 in the order of counts, 0 when not advocating), I (infected) and R (recovered)
   poses               x, y and heading of each robot
 Arrays that are fixed for the run
   initial_conditions  start poses of the robots

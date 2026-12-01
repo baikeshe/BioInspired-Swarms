@@ -13,7 +13,7 @@ defense.
 - `agent_based/` simulations with 800 agents
 - `simulation/` 50 robots in the Robotarium simulator
 - `hardware/` 18 robots on the physical [Robotarium](https://www.robotarium.gatech.edu)
-- `data/` results of the runs in the paper
+- `data/` results of the runs in the paper, described in `data/README.txt`
 
 ## Installation
 
@@ -43,7 +43,7 @@ python abm.py --outdir m2 [M2 OPTIONS]     # M2
 - `abm_first_run.mp4` animation of the first run
 - `committed_overlay.png` agents committed to each site over time
 - `undecided_overlay.png` undecided agents over time
-- `sir_curves.png` susceptible, infected and recovered agents over time
+- `sir_curves.png` susceptible, infected and recovered agents over time (M1 and M2 only)
 - `goal_metrics_per_run.csv` metrics of every run
 
 Each defense sweep does 20 runs per parameter value.
