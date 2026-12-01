@@ -13,7 +13,7 @@ defense.
 - `agent_based/` simulations with 800 agents
 - `simulation/` 50 robots in the Robotarium simulator
 - `hardware/` 18 robots on the physical [Robotarium](https://www.robotarium.gatech.edu)
-- `data/` results of the runs in the paper, described in `data/README.txt`
+- `data/` results of the runs in the paper
 
 ## Installation
 
@@ -43,7 +43,7 @@ python abm.py --outdir m2 [M2 OPTIONS]     # M2
 - `abm_first_run.mp4` animation of the first run
 - `committed_overlay.png` agents committed to each site over time
 - `undecided_overlay.png` undecided agents over time
-- `sir_curves.png` susceptible, infected and recovered agents over time (M1 and M2 only)
+- `sir_curves.png` susceptible, infected and recovered agents over time
 - `goal_metrics_per_run.csv` metrics of every run
 
 Each defense sweep does 20 runs per parameter value.
@@ -139,8 +139,6 @@ MIT License
 - [ ] Options for the M2 animation in `abm.py` (replaces `[M2 OPTIONS]`)
 - [ ] Per-run results of the information discounting sweep, to add to `data/agent_based/`
 - [ ] Confirm that C_low in the paper is `all_low_cov_frac_postT`
-- [ ] Confirm the site numbering in the paper against the 0-based site indices in the code
-- [ ] Rename `defence_tick` to `defense_tick` in the hardware scripts and `data/hardware/`
 - [ ] Full videos on the release page, 10 files (replaces `[Video](TODO)`)
   - agent-based M0, M1 and M2
   - 50-robot simulator, M0, M1 and M2 side by side, seed 4007 at 8x
