@@ -1,8 +1,8 @@
 """Read the result that a Robotarium script prints into its log and save it as an npz file.
 
-    python read_log.py logs/m2_defense_log.txt
+    python read_log.py log.txt
 
-The npz file holds these arrays for every time step.
+The npz file holds the same arrays as the result_*.npz file of the experiment scripts, for example
 counts     committed robots per site, in the column order site 1, site 2, site 4, site 3
 sir        numbers of susceptible, infected and recovered robots
 state      per robot the values y (committed), k (site), s (advocated site), I (infected) and R (recovered)

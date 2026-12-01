@@ -10,6 +10,6 @@ agent_based/mitigation/
 result_*.npz
 result_*.json
 
-# Data from the paper runs, kept locally and shared on request
+# Local copies of the paper runs, published in data/
 simulation/results/
 hardware/logs/

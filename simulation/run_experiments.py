@@ -3,14 +3,15 @@
     python run_experiments.py                              # 3 models x 20 seeds into results_rerun/
     python run_experiments.py --models m2 --seeds 4007     # a single run
     python run_experiments.py --summary results_rerun      # print the summary of finished runs
+    python run_experiments.py --summary ../data/simulation # print the summary of the runs from the paper
 
 Each run saves <out>/<model>_seed<seed>.npz with two arrays for every time step. counts holds the robots
 committed to each site in the column order site 1, site 2, site 4, site 3. sir holds the numbers of
 susceptible, infected and recovered robots. A short JSON summary is saved next to it. Runs that already exist
-are skipped. If the runs from the paper are present in results/, each new run is compared with the matching
-run there and the script prints whether the two are identical.
+are skipped. Each new run is compared with the matching run from the paper in data/simulation/ and the
+script prints whether the two are identical.
 
-One run takes about 25 minutes on one CPU core. Use --workers to run several at once.
+Runs go in parallel, 8 at a time by default. Use --workers to change this.
 """
 from pathlib import Path
 import argparse, json, sys, time
@@ -21,7 +22,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import config as C
 
-PAPER_RESULTS = HERE/'results'
+PAPER_RESULTS = HERE.parent/'data'/'simulation'
 
 
 def summarize(model, seed, counts, sir, extra=None):

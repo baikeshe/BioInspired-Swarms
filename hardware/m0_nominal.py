@@ -41,11 +41,13 @@ SHOW_FIGURE = True
 SITES = np.array([[-1.05, 0.55], [1.05, 0.55], [1.05, -0.55], [-1.05, -0.55]])
 QUALITY = (0.99, 0.94, 0.30, 0.60)
 
-# Decision parameters, the same as in the 50-robot simulation
-R_SENSE = 1.4               # communication radius in m
+# Site capacity for 18 robots
 CAP_EACH = 6                # desired capacity of each site
 BAND_FRAC = 0.3             # allocation band 4 to 8
 SUCCESS_LOW = 4             # lower allocation bound
+
+# Decision parameters, the same as in the 50-robot simulation
+R_SENSE = 1.4               # communication radius in m
 Q_START_FRAC = 0.99/6       # quorum opening threshold of one robot
 Q_STOP_FRAC = 0.0           # quorum closing threshold of zero robots
 LAM, BETA = 0.30, 0.04      # recruitment and cross-inhibition

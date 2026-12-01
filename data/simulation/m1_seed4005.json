@@ -1,0 +1,18 @@
+{
+  "model": "m1",
+  "seed": 4005,
+  "success": false,
+  "second_half_mean_site1": 5.0,
+  "second_half_mean_site2": 5.0,
+  "final_counts_site1_site2_site3_site4": [
+    5,
+    5,
+    20,
+    20
+  ],
+  "ever_infected": 50,
+  "peak_infected": 47,
+  "infected_at_end": 6,
+  "mean_neighbors": 18.085,
+  "collisions": 0
+}
