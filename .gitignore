@@ -4,6 +4,8 @@ __pycache__/
 simulation/results_rerun/
 agent_based/*_V3/
 agent_based/*_V4/
+agent_based/info_discount/
+agent_based/mitigation/
 .data/
 result_*.npz
 result_*.json

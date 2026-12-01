@@ -11,7 +11,7 @@ hardware M0, M1 and M2 overhead camera, raw
 hardware M0, M1 and M2 with the logged states drawn on, 8x
 -->
 
-The data from the Robotarium simulator and hardware runs in the paper are in `data.zip` on the releases page.
+The data from the agent-based, Robotarium simulator and hardware runs in the paper are in `data.zip` on the releases page.
 
 <p align="center"><img src="docs/abm_teaser.gif" width="100%" alt="Agent-based simulation of 800 agents under M0, M1 and M2"></p>
 
@@ -45,7 +45,6 @@ cd agent_based
 python abm.py --outdir m0                  # M0
 python abm.py --outdir m1 --sir-on 1       # M1
 python abm.py --outdir m2 [M2 OPTIONS]     # M2
-python defense_sweep.py --outdir sweep     # all 27 combinations of the defense parameters
 ```
 
 `abm.py` writes to `m0_V4/`
@@ -55,9 +54,22 @@ python defense_sweep.py --outdir sweep     # all 27 combinations of the defense 
 - `sir_curves.png` susceptible, infected and recovered agents over time
 - `goal_metrics_per_run.csv` metrics of every run
 
-`defense_sweep.py` writes to `sweep_V3/`
-- `combination_sweep_summary.csv` one row per combination
-- `combination_sweep_per_run.csv` one row per run
+The defense sweeps run 20 runs for each parameter value.
+
+```bash
+python info_discount_sweep.py --outdir info_discount   # information discounting, zealot attack
+python mitigation_sweep.py --outdir mitigation         # transmission mitigation, starvation attack
+python repulsion_sweep.py --outdir repulsion           # repulsive motion, starvation attack
+python defense_sweep.py --outdir combined              # all 27 combinations, both attacks
+```
+
+- `info_discount/` `wI_sweep_summary.csv` and `wI_key_metrics.csv`
+- `mitigation/` `mu_sweep_summary.csv`, `mu_sweep_per_run.csv` and `mu_key_metrics.csv`
+- `repulsion_V3/` `eta_sweep_summary.csv`, `eta_sweep_per_run.csv` and `eta_key_metrics.csv`
+- `combined_V3/` `combination_sweep_summary.csv`, `combination_sweep_per_run.csv` and `combination_key_metrics.csv`
+
+The paper reports `filled_by_T_mean` (P_fill), `all_low_cov_frac_postT_mean` (C_low) and
+`ever_infected_frac_final_mean` (F_inf). Our results are in `data.zip`.
 
 ## Robotarium simulator with 50 robots
 
