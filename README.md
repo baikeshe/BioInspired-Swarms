@@ -36,7 +36,7 @@ at the version we used.
 cd agent_based
 python abm.py --outdir m0                  # M0
 python abm.py --outdir m1 --sir-on 1       # M1
-python abm.py --outdir m2 [M2 OPTIONS]     # M2
+python abm.py --outdir m2 --sir-on 1 --mit-info-wI 0.05 --mit-mask-mu 0.22 --mit-eta-repel 0.005   # M2
 ```
 
 `abm.py` does 3 runs by default (`--runs`) and writes to `<outdir>_V4/`, for example `m0_V4/`
@@ -136,7 +136,6 @@ MIT License
 
 ## TODO
 
-- [ ] Options for the M2 animation in `abm.py` (replaces `[M2 OPTIONS]`)
 - [ ] Per-run results of the information discounting sweep, to add to `data/agent_based/`
 - [ ] Confirm that C_low in the paper is `all_low_cov_frac_postT`
 - [ ] Full videos on the release page, 10 files (replaces `[Video](TODO)`)
