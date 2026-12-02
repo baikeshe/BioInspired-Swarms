@@ -126,9 +126,8 @@ MIT License
 
 ## TODO
 
-- [ ] Full videos on the release page, 10 files (replaces `[Video](TODO)`)
+- [ ] Full videos on the release page, 7 files in `videos/` (replaces `[Video](TODO)`, steps in `videos/README.txt`)
   - agent-based M0, M1, and M2
   - 50-robot simulator, M0, M1, and M2 side by side, seed 4007 at 8x
-  - hardware M0, M1, and M2, raw overhead camera
   - hardware M0, M1, and M2 with the logged states drawn on, 8x
 - [ ] Repository URL (replaces `[REPOSITORY URL]`), paper link (replaces `[PAPER LINK]`), and BibTeX (replaces `[BIBTEX]`)

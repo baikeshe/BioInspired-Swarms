@@ -13,3 +13,6 @@ result_*.json
 # Local copies of the paper runs, published in data/
 simulation/results/
 hardware/logs/
+
+# Videos for the GitHub release, not tracked (see videos/README.txt)
+videos/
