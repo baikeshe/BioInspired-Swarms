@@ -89,7 +89,7 @@ python run_experiments.py --summary ../data/simulation
 
 <p align="center"><img src="docs/hardware.gif" width="100%" alt="Eighteen robots on the Robotarium under M0, M1, and M2"></p>
 
-Each colored ring indicates the site to which a robot is committed. Red crosses mark infected robots, and green dots mark recovered robots.
+Each colored ring indicates the site to which a robot is committed. Red crosses mark infected robots, and green badges mark recovered robots.
 
 ```bash
 cd hardware
