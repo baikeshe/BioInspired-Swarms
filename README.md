@@ -2,7 +2,7 @@
 
 Baike She, Yanwei Du, Patricio A. Vela, and Matthew Hale
 
-[Paper]([PAPER LINK]) | [Video](TODO) | [Data](data)
+[Paper]([PAPER LINK]) | [Video](https://github.com/baikeshe/BioInspired-Swarms/releases/tag/v1.0) | [Data](data)
 
 <p align="center"><img src="docs/abm_teaser.gif" width="100%" alt="Agent-based simulation of 800 agents under M0, M1, and M2"></p>
 
