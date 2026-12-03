@@ -18,7 +18,7 @@ A robot swarm chooses the best sites and allocates its robots across them while 
 You need Python 3.10 or newer and [FFmpeg](https://ffmpeg.org).
 
 ```bash
-git clone [REPOSITORY URL]
+git clone https://github.com/baikeshe/BioInspired-Swarms.git
 cd resilient-bio-inspired-collective-behavior
 python3 -m venv .venv
 source .venv/bin/activate
@@ -125,9 +125,4 @@ Our three runs on real robots are in `data/hardware/`, one npz file per model.
 MIT License
 
 ## TODO
-
-- [ ] Full videos on the release page, 7 files in `videos/` (replaces `[Video](TODO)`, steps in `videos/README.txt`)
-  - agent-based M0, M1, and M2
-  - 50-robot simulator, M0, M1, and M2 side by side, seed 4007 at 8x
-  - hardware M0, M1, and M2 with the logged states drawn on, 8x
-- [ ] Repository URL (replaces `[REPOSITORY URL]`), paper link (replaces `[PAPER LINK]`), and BibTeX (replaces `[BIBTEX]`)
+- [ ] paper link (replaces `[PAPER LINK]`), and BibTeX (replaces `[BIBTEX]`)
