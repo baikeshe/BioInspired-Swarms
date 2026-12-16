@@ -2,7 +2,7 @@
 
 Baike She, Yanwei Du, Patricio A. Vela, and Matthew Hale
 
-[Paper]([PAPER LINK]) | [Video](https://github.com/baikeshe/BioInspired-Swarms/releases/tag/v1.0) | [Data](data)
+[Paper](https://arxiv.org/abs/2612.19354) | [Video](https://github.com/baikeshe/BioInspired-Swarms/releases/tag/v1.0) | [Data](data)
 
 <p align="center"><img src="docs/abm_teaser.gif" width="100%" alt="Agent-based simulation of 800 agents under M0, M1, and M2"></p>
 
@@ -116,13 +116,21 @@ Our three runs on real robots are in `data/hardware/`, one npz file per model.
 
 ## Citation
 
+If you find this work useful, please cite our paper:
+
 ```bibtex
-[BIBTEX]
+@misc{she2026bioinspired,
+  title         = {{Bio-Inspired Resilient Collective Decision-Making and Allocation in Robot Swarms Under Contagious Attacks}},
+  author        = {She, Baike and Du, Yanwei and Vela, Patricio A. and Hale, Matthew},
+  year          = {2026},
+  eprint        = {2612.19354},
+  archivePrefix = {arXiv},
+  primaryClass  = {eess.SY},
+  doi           = {10.48550/arXiv.2612.19354},
+  url           = {https://arxiv.org/abs/2612.19354}
+}
 ```
 
 ## License
 
 MIT License
-
-## TODO
-- [ ] paper link (replaces `[PAPER LINK]`), and BibTeX (replaces `[BIBTEX]`)
